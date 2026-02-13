@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="home">
+        <div class="navbar">
+            <h2>Akash Ahmad</h2>
+            <ul class="nav-link">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                ☰
+            </div>
+        </div>
+    </header>
+    <section id="about">
+        <h3>About Mee </h3>
+        <div class="about-container">
+            <div class="about-left">
+                <h2>About Me</h2>
+                <p>
+                    Hi! I am Akash Ahmad, a passionate frontend developer learning HTML, CSS, and JavaScript.
+                    I create clean and responsive websites for clients and personal projects.
+                </p>
+            </div>
+            <div class="about-right">
+                <img src="profile.jpeg" alt="img">
+            </div>
+        </div>
+    </section>
+    <section id="services">
+        <h2>My Services</h2>
+        <div class="services-container">
+
+            <div class="service-box">
+                <h3>Web Design</h3>
+                <p>I create modern and responsive website designs.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Frontend Development</h3>
+                <p>Building interactive websites using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Website Customization</h3>
+                <p>Improving and customizing existing websites.</p>
+            </div>
+
+        </div>
+    </section>
+    <section id="skills">
+        <h3>Skills</h3>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive Design</div>
+        </div>
+    </section>
+    <section id="projects">
+        <h3>My projects</h3>
+        <div class="projects-container">
+            <div class="project-box">
+                <h2>Veco Electro Work</h2>
+                <p>This is a fully responsive My first project Built using HTML,CSS and javascript</p>
+                <a href="https://kashi-akash.github.io/FirstTaskLandingPage/" target="_blank">View Project</a>
+            </div>
+            <div class="project-box">
+                <h2>Veco Electro Work</h2>
+                <p>This is a fully responsive My first project Built using HTML,CSS and javascript</p>
+                <a href="https://kashi-akash.github.io/vew/" target="_blank">View Project</a>
+            </div>
+            <div class="project-box">
+                <h2>Veco Electro Work</h2>
+                <p>This is a fully responsive My first project Built using HTML,CSS and javascript</p>
+                <a href="https://kashi-akash.github.io/2nd-project-practice/" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>Akash Ahmad</h3>
+                <p>
+                    I am Akash Ahmad, a web developer<br> creating modern and responsive websites.
+                </p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Skills">Skills</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-box">
+                <h3>Follow Me</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Akash Ahmad | All Rights Reserved
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() {
+            document.querySelector(".nav-link").classList.toggle("active");
+        }
+    </script>
+
+</body>
+
+</html>
